@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link href="https://fonts.googleapis.com">
+    <link href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">    
+    <link rel="stylesheet" href="style.css">
+    <title>Student Result Portal</title>
+</head>
+<body>
+    <main class="container">
+        <div class="registration-card">
+            <h1>Student Result Portal</h1>
+            <p class="description">
+                Enter your registration number below to view your examination result.
+            </p>
+            <form id="registrationForm">
+                <div class="input-group">
+                    <label for="regNumber">
+                        Registration Number
+                    </label>
+                    <input
+                        type="text"
+                        id="regNumber"
+                        name="regNumber"
+                        placeholder="Enter your registration number"
+                        required
+                    >
+                </div>
+                <button type="button" onclick="checkRegNumber()">
+                    View Result
+                </button>
+            </form>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

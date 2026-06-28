@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Hanken Grotesk", sans-serif;
+    background-color: hsl(221, 100%, 96%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.student-details{
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.student-details h2{
+    color: hsl(224, 30%, 27%);
+    margin-bottom: 5px;
+}
+
+.student-details p{
+    color: gray;
+}
+
+.container{
+    display: flex;
+    width: 740px;
+    background: white;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.result{
+    width: 50%;
+    background: linear-gradient(
+        hsl(252,100%,67%),
+        hsl(241,81%,54%)
+    );
+    color: white;
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.result h3{
+    color: hsl(241,100%,89%);
+    font-size: 22px;
+    margin-bottom: 30px;
+}
+
+.circle{
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+        hsla(256,72%,46%,1),
+        hsla(241,72%,46%,0)
+    );
+}
+
+.circle h1{
+    font-size: 70px;
+    font-weight: 800;
+}
+
+.circle p{
+    color: hsl(241,100%,89%);
+    font-size: 18px;
+}
+
+.result h2{
+    margin-top: 30px;
+    font-size: 30px;
+}
+
+.description{
+    margin-top: 20px;
+    line-height: 1.6;
+    color: hsl(241,100%,89%);
+    font-size: 18px;
+}
+
+.summary{
+    width: 50%;
+    padding: 40px;
+}
+
+.summary h3{
+    color: hsl(224,30%,27%);
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+.box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.category{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.category img{
+    width: 20px;
+    height: 20px;
+}
+
+.reaction{
+    background: hsla(0,100%,67%,0.1);
+    color: hsl(0,100%,67%);
+}
+
+.memory{
+    background: hsla(39,100%,56%,0.1);
+    color: hsl(39,100%,56%);
+}
+
+.verbal{
+    background: hsla(166,100%,37%,0.1);
+    color: hsl(166,100%,37%);
+}
+
+.visual{
+    background: hsla(234,85%,45%,0.1);
+    color: hsl(234,85%,45%);
+}
+
+.box strong{
+    color: hsl(224,30%,27%);
+}
+
+button{
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: hsl(224,30%,27%);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover{
+    background: linear-gradient(
+        hsl(252,100%,67%),
+        hsl(241,81%,54%)
+    );
+}
+
+@media(max-width:768px){
+    .container{
+        width:100%;
+        flex-direction:column;
+    }
+
+    .result{
+        width:100%;
+        border-radius: 30px 30px 30px 30px;
+    }
+
+    .summary{
+        width:100%;
+    }
+}

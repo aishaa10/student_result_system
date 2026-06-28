@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Hanken Grotesk", sans-serif;
+    background: linear-gradient(
+        hsl(252, 100%, 67%),
+        hsl(241, 81%, 54%)
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.registration-card{
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.registration-card h1{
+    text-align: center;
+    color: hsl(224, 30%, 27%);
+    margin-bottom: 15px;
+}
+
+.description{
+    text-align: center;
+    color: gray;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+label{
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: hsl(224, 30%, 27%);
+}
+
+input{
+    padding: 15px;
+    border: 2px solid hsl(221, 100%, 96%);
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 25px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus{
+    border-color: hsl(241, 81%, 54%);
+}
+
+button{
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: hsl(224, 30%, 27%);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+
+button:hover{
+    background: linear-gradient(
+        hsl(252, 100%, 67%),
+        hsl(241, 81%, 54%)
+    );
+}
+
+
+@media(max-width:480px){
+    .registration-card{
+        padding:30px 20px;
+    }
+
+}

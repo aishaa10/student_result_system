@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result</title>
+    <link rel="stylesheet" href="result.css">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+</head>
+<body onload="loadResult()">
+<div class="student-details">
+    <h2 id="studentName"></h2>
+    <p>
+        Registration Number:
+        <span id="studentReg"></span>
+    </p>
+</div>
+<div class="container">
+    <div class="result">
+        <h3>Your Result</h3>
+        <div class="circle">
+            <h1 id="overallScore"></h1>
+            <p>of 100</p>
+        </div>
+        <h2 id="grade"></h2>
+        <p class="description">
+            You scored higher than
+            <span id="percentile"></span>%
+            of the people who have taken these tests.
+        </p>
+    </div>
+    <div class="summary">
+        <h3>Summary</h3>
+        <div class="box reaction">
+            <span class="category">
+                <img src="images/icon-reaction.svg" alt="reaction">
+                 Reaction</span>
+            <span><strong id="reaction"></strong> / 100</span>
+        </div>
+        <div class="box memory">
+            <span class="category">
+                <img src="images/icon-memory.svg" alt="">
+                 Memory</span>
+            <span><strong id="memory"></strong> / 100</span>
+        </div>
+        <div class="box verbal">
+            <span class="category">
+                <img src="images/icon-verbal.svg" alt="">
+                Verbal</span>
+            <span><strong id="verbal"></strong> / 100</span>
+        </div>
+        <div class="box visual">
+            <span class="category">
+                <img src="images/icon-visual.svg" alt="">
+                Visual</span>
+            <span><strong id="visual"></strong> / 100</span>
+        </div>
+        <button onclick="window.location='index.html'">
+            Continue
+        </button>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
