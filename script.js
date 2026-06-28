@@ -50,6 +50,7 @@ function checkRegNumber() {
     let found = false;
     for (let i = 0; i < students.length; i++) {
         if (regNumber == students[i].regNumber) {
+            localStorage.setItem("studentIndex", i);
              alert("Registration number accepted!");
             window.location = "results.html";
             return;
@@ -114,8 +115,7 @@ for (let i = 0; i < students.length; i++) {
 
     let studentsBehind = students.length - position;
     average = Math.round(average);
-    console.log("Average:", average);
-console.log("Position:", position);
+    
 
     let percentile =
     (studentsBehind / students.length) * 100;
